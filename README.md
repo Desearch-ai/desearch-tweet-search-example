@@ -1,6 +1,6 @@
 # Desearch Tweet Search Example
 
-Made by Desearch | https://desearch.ai
+Made by Desearch | [https://desearch.ai](https://www.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-tweet-search-example)
 
 A one-page web app to search public X posts with filters and export the results to CSV, built on the Desearch API X search endpoint (`GET https://api.desearch.ai/twitter`). Python standard library only: no framework, no X account, no X developer setup.
 
@@ -18,7 +18,7 @@ Latest live run: 2026-10-17, see [samples/live-run-2026-10-17.md](samples/live-r
 ## Requirements
 
 - Python 3.9 or newer.
-- A Desearch API key from [console.desearch.ai](https://console.desearch.ai).
+- A Desearch API key from [console.desearch.ai](https://console.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-tweet-search-example).
 
 ## Install
 
